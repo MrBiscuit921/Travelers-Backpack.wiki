@@ -1,6 +1,6 @@
 - Sheep Backpack
 
-<img src="https://imgur.com/qeh94B1" alt="crafting recipe" width="300" height="139"/>
+<img src="https://imgur.com/le5aHXz" alt="crafting recipe" width="300" height="139"/>
 
 ***
 
