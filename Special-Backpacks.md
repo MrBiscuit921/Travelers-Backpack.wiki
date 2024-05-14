@@ -1,18 +1,18 @@
 - Sheep Backpack
 
-<img src="https://imgur.com/le5aHXz" alt="crafting recipe" width="300" height="139"/>
+<img src="https://i.imgur.com/le5aHXz.png" alt="crafting recipe" width="300" height="139"/>
 
 ***
 
 - Chicken Backpack
 
-<img src="https://imgur.com/0sj1tiT" alt="crafting recipe" width="300" height="139"/>
+<img src="https://i.imgur.com/0sj1tiT.png" alt="crafting recipe" width="300" height="139"/>
 
 ***
 
 
 - Squid Backpack
 
-<img src="https://imgur.com/fFAMc3t" alt="crafting recipe" width="300" height="139"/>
+<img src="https://i.imgur.com/fFAMc3t.png" alt="crafting recipe" width="300" height="139"/>
 
 
